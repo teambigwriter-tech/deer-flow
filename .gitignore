@@ -1,4 +1,4 @@
-# DeerFlow docker image cache
+﻿# DeerFlow docker image cache
 docker/.cache/
 # oh-my-claudecode state
 .omc/
@@ -66,3 +66,5 @@ config.yaml.bak
 /frontend/playwright-report/
 .gstack/
 .worktrees
+.codegraph
+docker/docker-compose.local.yaml
